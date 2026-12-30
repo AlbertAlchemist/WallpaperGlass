@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b3b8f"/><stop offset=".55" stop-color="#c0628f"/><stop offset="1" stop-color="#f2a65a"/></linearGradient>
+    <g id="art"><rect width="400" height="250" fill="url(#sky)"/><circle cx="290" cy="82" r="34" fill="#ffe9c4"/><path d="M0 190L80 120L150 175L230 100L320 180L400 130V250H0Z" fill="#2b2350"/><path d="M0 215L110 170L210 215L310 175L400 210V250H0Z" fill="#1a1636"/><g fill="#fff"><circle cx="60" cy="40" r="2"/><circle cx="120" cy="70" r="1.6"/><circle cx="185" cy="35" r="2"/><circle cx="230" cy="62" r="1.4"/><circle cx="355" cy="38" r="1.8"/></g></g>
+    <clipPath id="c"><rect width="400" height="250" rx="10"/></clipPath>
+  </defs>
+  <rect width="960" height="420" fill="#f7f6f3"/>
+  <g transform="translate(40 70)">
+    <g clip-path="url(#c)"><use href="#art"/></g>
+    <text x="0" y="-18" font-size="19" font-weight="600" fill="#222">Wallpaper Engine</text>
+    <text x="0" y="284" font-size="16" fill="#444">你选的壁纸，实时渲染</text>
+    <text x="0" y="308" font-size="14" fill="#666">Your live wallpaper</text>
+  </g>
+  <path d="M456 195H496M484 183L497 195L484 207" fill="none" stroke="#c0392b" stroke-width="4"/>
+  <g transform="translate(520 70)">
+    <g clip-path="url(#c)"><use href="#art"/>
+      <rect width="400" height="250" fill="#1c1c1f" opacity=".74"/>
+      <rect width="96" height="250" fill="#000" opacity=".22"/>
+      <g fill="#fff" opacity=".85"><rect x="14" y="44" width="62" height="7" rx="3"/><rect x="14" y="64" width="50" height="7" rx="3"/><rect x="14" y="84" width="66" height="7" rx="3"/><rect x="120" y="50" width="210" height="8" rx="4"/><rect x="120" y="70" width="240" height="8" rx="4"/><rect x="120" y="90" width="160" height="8" rx="4"/></g>
+      <rect x="120" y="196" width="256" height="34" rx="10" fill="#fff" opacity=".16"/>
+      <g stroke="#fff" stroke-width="1.6" fill="none"><path d="M326 17H336"/><rect x="348" y="12" width="9" height="9"/><path d="M370 12L379 21M379 12L370 21"/></g>
+    </g>
+    <rect width="400" height="250" rx="10" fill="none" stroke="#333"/>
+    <text x="0" y="-18" font-size="19" font-weight="600" fill="#222">Claude · Codex · Antigravity</text>
+    <text x="0" y="284" font-size="16" fill="#444">同一张壁纸出现在窗口背后，没有桌面图标</text>
+    <text x="0" y="308" font-size="14" fill="#666">Same wallpaper behind the app, no desktop icons</text>
+  </g>
+</svg>
